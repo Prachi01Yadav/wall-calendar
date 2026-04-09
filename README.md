@@ -1,6 +1,7 @@
 # Wall Calendar — Interactive React Component
 
 ## Folder Structure
+```
 wall-calendar/
 ├── src/
 │   ├── app/
@@ -34,6 +35,8 @@ wall-calendar/
 │       └── months/                   # Jan.jpg, Feb.jpg ... (hero images)
 ├── README.md
 └── package.json
+```
+
 
 ## Features
 - Wall calendar aesthetic with monthly hero images
