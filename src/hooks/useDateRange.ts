@@ -6,19 +6,15 @@ export function useDateRange() {
   const [range, setRange] = useState<DateRange>({ start: null, end: null });
 
   function selectDate(date: Date) {
-    // No selection yet — set start
     if (!range.start && !range.end) {
       setRange({ start: date, end: null });
       return;
     }
 
-    // Start selected but no end — set end
     if (range.start && !range.end) {
-      // If clicked before start, swap
       if (date < range.start) {
         setRange({ start: date, end: range.start });
       } else if (isSame(date, range.start)) {
-        // Clicked same day — reset
         setRange({ start: null, end: null });
       } else {
         setRange({ start: range.start, end: date });
@@ -26,7 +22,6 @@ export function useDateRange() {
       return;
     }
 
-    // Both selected — start fresh
     setRange({ start: date, end: null });
   }
 

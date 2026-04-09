@@ -33,10 +33,10 @@ export default function CalendarGrid({
         {DAY_NAMES.map(d => (
           <div key={d} style={{
             textAlign: "center",
-            fontSize: 11,
-            fontWeight: 600,
+            fontSize: 15,
+            fontWeight: 800,
             color: "#aaa",
-            padding: "4px 0",
+            padding: "8px 0",
             letterSpacing: "0.05em",
           }}>
             {d}

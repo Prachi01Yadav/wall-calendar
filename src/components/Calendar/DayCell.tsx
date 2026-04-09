@@ -26,9 +26,13 @@ export default function DayCell({
   return (
     <motion.button
       onClick={() => onClick(date)}
-      whileHover={{ scale: 1.12, y: -3 }}
-      whileTap={{ scale: 0.95 }}
-      transition={{ type: "spring", stiffness: 400, damping: 20 }}
+      whileHover={
+        selected
+          ? { scale: 1.08 }                          
+          : { backgroundColor: accentLight, scale: 1 } 
+      }
+      whileTap={{ scale: 0.93 }}
+      transition={{ duration: 0.15, ease: "easeOut" }}
       style={{
         position: "relative",
         width: "100%",
@@ -52,7 +56,7 @@ export default function DayCell({
           ? `2px solid ${accent}`
           : "none",
         outlineOffset: -2,
-        transition: "background 0.2s, color 0.2s",
+        transition: "background 0.15s ease, color 0.15s ease",
         padding: 0,
       }}
     >

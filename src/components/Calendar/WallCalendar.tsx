@@ -16,7 +16,6 @@ export default function WallCalendar() {
   const n     = useNotes();
   const theme = monthThemes[cal.month];
 
-  // Update CSS accent variable on every render
   if (typeof document !== "undefined") {
     document.documentElement.style.setProperty("--accent",       theme.accent);
     document.documentElement.style.setProperty("--accent-light", theme.accentLight);

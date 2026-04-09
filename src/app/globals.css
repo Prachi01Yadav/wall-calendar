@@ -11,10 +11,10 @@
 }
 
 body {
-  font-family: var(--font-dm-sans, system-ui, sans-serif);
+  font-family: var(--font-sans, system-ui, sans-serif);
   background: #f5f3ee;
   min-height: 100vh;
-  transition: background 0.4s ease, color 0.4s ease;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 .dark body {

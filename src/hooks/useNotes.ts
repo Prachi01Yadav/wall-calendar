@@ -6,7 +6,6 @@ import { formatDateKey } from "@/lib/dateUtils";
 export function useNotes() {
   const [notes, setNotes] = useState<Note[]>([]);
 
-  // Load from localStorage on mount
   useEffect(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY_NOTES);
@@ -14,7 +13,6 @@ export function useNotes() {
     } catch {}
   }, []);
 
-  // Save to localStorage whenever notes change
   useEffect(() => {
     try {
       localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(notes));
@@ -36,7 +34,7 @@ export function useNotes() {
       rangeEnd,
       createdAt:  Date.now(),
       color:      NOTE_COLORS[Math.floor(Math.random() * NOTE_COLORS.length)],
-      rotation:   Math.random() * 6 - 3, // -3deg to +3deg
+      rotation:   Math.random() * 6 - 3, 
     };
     setNotes(prev => [newNote, ...prev]);
   }

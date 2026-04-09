@@ -4,7 +4,6 @@ import { STORAGE_KEY_THEME } from "@/lib/constants";
 export function useTheme() {
   const [isDark, setIsDark] = useState(false);
 
-  // Load theme on mount
   useEffect(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY_THEME);
@@ -13,7 +12,7 @@ export function useTheme() {
         setIsDark(dark);
         document.documentElement.classList.toggle("dark", dark);
       } else {
-        // Use system preference as default
+        
         const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
         setIsDark(prefersDark);
         document.documentElement.classList.toggle("dark", prefersDark);
